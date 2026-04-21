@@ -15,6 +15,10 @@ Put the service account JSON file in this directory and run (replace the name of
 ```sh
 ./get_project_info.rb ./service_account.json
 ```
+To run against the service account permissions, and determine if the correct permissions are granted:
+```sh
+./validate_fcm_credentials.rb ./service_account.json
+```
 
 The script:
 1. Validates the JSON: parses, & checks for required keys.
